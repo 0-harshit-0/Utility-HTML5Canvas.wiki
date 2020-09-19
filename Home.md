@@ -16,15 +16,15 @@ I will be using 'myStack' as an example variable.
   `let myStack = new Stack(size_of_your_choice);`
 
 * Push elements into Stack:<br>
-  `myStack.push(value);`
+  `myStack.push(value);`<br>
  **This function returns the _stack array_**
 
 * Pop element from Stack:<br>
-  `myStack.pop();`
+  `myStack.pop();`<br>
  **This function returns the _popped value_**
 
 * Peek elements of Stack:<br>
-  `myStack.peek();`
+  `myStack.peek();`<br>
  **This function also returns the _stack array_**
 
 ***
