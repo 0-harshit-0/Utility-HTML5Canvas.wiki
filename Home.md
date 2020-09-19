@@ -6,7 +6,7 @@ description
 
 ## Stack.js
 
-By default size of stack is set to 10. Though due to the dynamic nature of JavaScript It can be stretched to any size at any time.
+By default size of stack is set to 10. But knowing JavaScript's dynamic nature it's size can be stretched to any limit. So, to prevent this an error will be thrown and instruction will be stopped.
 I will be using 'myStack' as an example variable.
 
 * Create a new Stack Object:<br>
