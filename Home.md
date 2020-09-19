@@ -4,10 +4,35 @@ description
 
 ***
 
+## Stack.js
+
+By default size of stack is set to 10. Though due to the dynamic nature of JavaScript It can be stretched to any size at any time.
+I will be using 'myStack' as an example variable.
+
+* Create a new Stack Object:<br>
+  `let myStack = new Stack();`
+
+* Create a new Stack Object with size:<br>
+  `let myStack = new Stack(size_of_your_choice);`
+
+* Push elements into Stack:<br>
+  `myStack.push(value);`
+ **This function returns the _stack array_**
+
+* Pop element from Stack:<br>
+  `myStack.pop();`
+ **This function returns the _popped value_**
+
+* Peek elements of Stack:<br>
+  `myStack.peek();`
+ **This function also returns the _stack array_**
+
+***
+
 ## Vector2D.js
 
 Library only provides static function.
-I will be using 'v' as a example variable name throughout the guide.
+I will be using 'v' as an example variable name.
 
 * Create a new (0,0) vector:<br>
   `let v = new Vector();`
@@ -38,4 +63,3 @@ I will be using 'v' as a example variable name throughout the guide.
     `Vector2D.div(vector_object, vector_object);`
   2. Division of vector and a constant:<br>
     `Vector2D.div(vector_object, constant);`
-
