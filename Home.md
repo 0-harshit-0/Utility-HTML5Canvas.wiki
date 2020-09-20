@@ -84,6 +84,7 @@ I will be using 'v' as an example variable name.
 * Angle between two Vectors:<br>
     `Vector2D.angleBetween(vector_object, vector_object);`
 
+***
 
 ## Shapes.js
 
@@ -119,4 +120,4 @@ des...
      ctx.stroke();//to make a stroked ball
      ctx.fill(); //to make a filled ball`
 
-                                                             +++++++++++++end++++++++++++++++
+                                                 +++++++++++++end++++++++++++++++
