@@ -46,10 +46,12 @@ I will be using 'v' as an example variable name.
   2. addition of vector and a constant:<br>
     `Vector2D.add(vector_object, constant);`
 
-* Multiplication of Vectors:
-  1. multiplying two vector:<br>
+* Scaling of Vectors:
+  1. To a particular number:<br>
+    `Vector2D.setMag(constant, vector_object);`
+  2. With a vector:<br>
     `Vector2D.mul(vector_object, vector_object);`
-  2. multiplication of vector and a constant (or scaling a vector):<br>
+  3. With a constant:<br>
     `Vector2D.mul(vector_object, constant);`
 
 * Subtraction of Vectors:
@@ -63,3 +65,21 @@ I will be using 'v' as an example variable name.
     `Vector2D.div(vector_object, vector_object);`
   2. Division of vector and a constant:<br>
     `Vector2D.div(vector_object, constant);`
+
+* Dot Product of Vectors:<br>
+    `Vector2D.dot(vector_object, vector_object);`
+
+* Magnitude of Vector:<br>
+    `Vector2D.magnitude(vector_object);`
+
+* Normalization of Vectors:<br>
+    `Vector2D.normalize(vector_object);`
+
+* Limit the size of a Vector:<br>
+    `Vector2D.limit(constant_limit, vector_object);`
+
+* Distance between two Vectors:<br>
+    `Vector2D.distance(vector_object, vector_object);`
+
+* Angle between two Vectors:<br>
+    `Vector2D.angleBetween(vector_object, vector_object);`
