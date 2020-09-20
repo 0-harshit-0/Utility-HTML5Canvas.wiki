@@ -83,3 +83,40 @@ I will be using 'v' as an example variable name.
 
 * Angle between two Vectors:<br>
     `Vector2D.angleBetween(vector_object, vector_object);`
+
+
+## Shapes.js
+
+des...
+
+* Create a new Shapes object and provide canvas context interface as an argument.<br>
+  `let s = new Shapes(canvas_context);`
+
+  For example:<br>
+    `const ctx = document.querySelector('canvas').getContext('2d');
+     let s = new Shapes(ctx);`
+
+* Lines:<br>
+  `s.line(start_x, start_y, end_x, end_y, stroke_clr, fill_clr);`
+
+  For example:<br>
+    `s.line(0, 0, 10, 10);
+     ctx.stroke();`
+
+* Box:<br>
+  `s.box(start_x, start_y, width, height, stroke_clr, fill_clr);`
+
+  For example:<br>
+    `s.box(0, 0, 10, 10);
+     ctx.stroke();//to make a stroked box
+     ctx.fill(); //to make a filled box`
+
+* Circle:<br>
+  `s.circle(start_x, start_y, radii, stroke_clr, fill_clr);`
+
+  For example:<br>
+    `s.circle(10, 10, 10);
+     ctx.stroke();//to make a stroked ball
+     ctx.fill(); //to make a filled ball`
+
+                                                             +++++++++++++end++++++++++++++++
