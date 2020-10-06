@@ -139,7 +139,7 @@ des...
   **rotate and anticlock are not mandatory and there default values are 0 and false respectively.**
 
   For example:<br>
-    `s.ellipse(10, 10, 10, 10, Math.PI*2, Math.PI*2);`<br>
+    `s.ellipse(10, 10, 10, 10, Math.PI*4, 0);`<br>
     `s.stroke('black');//to make a stroked ellipse`<br>
     `s.fill('red'); //to make a filled ellipse`
 
