@@ -17,7 +17,7 @@ I will be using 'myStack' as an example variable.
 
 * Push elements into Stack:<br>
   `myStack.push(value);`<br>
- **This function returns the _stack array_**
+ **This function returns the _value being pushed_**
 
 * Pop element from Stack:<br>
   `myStack.pop();`<br>
@@ -98,26 +98,49 @@ des...
     `let s = new Shapes(ctx);`
 
 * Lines:<br>
-  `s.line(start_x, start_y, end_x, end_y, stroke_clr, fill_clr);`
+  `s.line(start_x, start_y, end_x, end_y);`
 
   For example:<br>
     `s.line(0, 0, 10, 10);`<br>
-    `ctx.stroke();`
+    `s.fill('gray');`
+
 
 * Box:<br>
-  `s.box(start_x, start_y, width, height, stroke_clr, fill_clr);`
+  `s.box(start_x, start_y, width, height);`
 
   For example:<br>
     `s.box(0, 0, 10, 10);`<br>
-    `ctx.stroke();//to make a stroked box`<br>
-    `ctx.fill(); //to make a filled box`
+    `s.stroke('black');//to make a stroked box`<br>
+    `s.fill('red'); //to make a filled box`
+
 
 * Circle:<br>
-  `s.circle(start_x, start_y, radii, stroke_clr, fill_clr);`
+  `s.circle(start_x, start_y, radii);`
 
   For example:<br>
     `s.circle(10, 10, 10);`<br>
-    `ctx.stroke();//to make a stroked ball`<br>
-    `ctx.fill(); //to make a filled ball`
+    `s.stroke('black');//to make a stroked ball`<br>
+    `s.fill('red'); //to make a filled ball`
+
+* Triangle:<br>
+  1. Equilateral:
+    `s.eqiTri(length, start_x, start_y, rotate_angle);`
+    
+    **rotate is not mandatory and it's default value is 0.**
+    For example:<br>
+      `s.eqiTri(10, 10, 10, 10);`<br>
+      `s.stroke('black');//to make a stroked triangle`<br>
+      `s.fill('red'); //to make a filled triangle`
+
+
+* Ellipse:<br>
+  `s.ellipse(start_x, start_y, radius_x, radius_y, startangle, endangle, rotate, anticlock);`
+
+  **rotate and anticlock are not mandatory and there default values are 0 and false respectively.**
+
+  For example:<br>
+    `s.ellipse(10, 10, 10, 10, Math.PI*2, Math.PI*2);`<br>
+    `s.stroke('black');//to make a stroked ellipse`<br>
+    `s.fill('red'); //to make a filled ellipse`
 
                                           +++++++++++++end++++++++++++++++
