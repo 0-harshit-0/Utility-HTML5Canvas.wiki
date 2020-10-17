@@ -4,16 +4,14 @@ description
 
 ***
 
-## Stack.js
+## Data Structures
 
-By default size of stack is set to 10. But knowing JavaScript's dynamic nature it's size can be stretched to any limit. So, to prevent this an error will be thrown and instruction will be stopped.
-I will be using 'myStack' as an example variable.
+### stacks
+
+'myStack' will be used as an example variable.
 
 * Create a new Stack Object:<br>
   `let myStack = new Stack();`
-
-* Create a new Stack Object with size:<br>
-  `let myStack = new Stack(size_of_your_choice);`
 
 * Push elements into Stack:<br>
   `myStack.push(value);`<br>
@@ -24,8 +22,27 @@ I will be using 'myStack' as an example variable.
  **This function returns the _popped value_**
 
 * Peek elements of Stack:<br>
-  `myStack.peek();`<br>
- **This function also returns the _stack array_**
+  `myStack.view();`<br>
+ **This function returns the _stack array_**
+
+### Queues
+
+'myQueue' will be used as an example variable.
+
+* Create a new Queue Object:<br>
+  `let myQueue= new Queue();`
+
+* Push elements into Queue:<br>
+  `myQueue.push(value);`<br>
+ **This function returns the _value being pushed_**
+
+* Pop element from the Queue:<br>
+  `myQueue.pop();`<br>
+ **This function returns the _popped value_**
+
+* Peek elements of Queue:<br>
+  `myQueue.view();`<br>
+ **This function returns the _Queue array_**
 
 ***
 
@@ -88,14 +105,21 @@ I will be using 'v' as an example variable name.
 
 ## Shapes.js
 
-des...
-
 * Create a new Shapes object and provide canvas context interface as an argument.<br>
   `let s = new Shapes(canvas_context);`
 
   For example:<br>
     `const ctx = document.querySelector('canvas').getContext('2d');`<br>
     `let s = new Shapes(ctx);`
+
+* Fill and Stroke:<br>
+ `s.fill(color[rgb, rgba, hex, string]);`
+ `s.stroke(color[rgb, rgba, hex, string]);`
+
+  For example:<br>
+    `s.fill('gray');`
+    `s.stroke(#000000);`
+
 
 * Lines:<br>
   `s.line(start_x, start_y, end_x, end_y);`
@@ -124,11 +148,11 @@ des...
 
 * Triangle:<br>
   1. Equilateral:
-    `s.eqiTri(length, start_x, start_y, rotate_angle);`
+    `s.eqTri(length, start_x, start_y, rotate_angle);`
     
     **rotate is not mandatory and it's default value is 0.**
     For example:<br>
-      `s.eqiTri(10, 10, 10, 10);`<br>
+      `s.eqTri(10, 10, 10, 10);`<br>
       `s.stroke('black');//to make a stroked triangle`<br>
       `s.fill('red'); //to make a filled triangle`
 
@@ -136,10 +160,21 @@ des...
 * Ellipse:<br>
   `s.ellipse(start_x, start_y, radius_x, radius_y, startangle, endangle, rotate, anticlock);`
 
-  **rotate and anticlock are not mandatory and there default values are 0 and false respectively.**
+  **rotate and anti-clock are not mandatory and there default values are 0 and false respectively.**
 
   For example:<br>
     `s.ellipse(10, 10, 10, 10, Math.PI*4, 0);`<br>
+    `s.stroke('black');//to make a stroked ellipse`<br>
+    `s.fill('red'); //to make a filled ellipse`
+
+
+* Complex Shapes (more than 4 sides):<br>
+  `s.complex(length, start_x, start_y, sides, angle);`
+
+  **sides has a default value of 3 and angle is not mandatory and it's default values is 0.**
+
+  For example:<br>
+    `s.complex(10, 10, 10, 5); //creates a pentagon`<br>
     `s.stroke('black');//to make a stroked ellipse`<br>
     `s.fill('red'); //to make a filled ellipse`
 
