@@ -8,98 +8,142 @@ description
 
 ### stacks
 
-'myStack' will be used as an example variable.
+_'myStack'_ will be used as an example variable.
 
-* Create a new Stack Object:<br>
-  `let myStack = new Stack();`
+* Create a new Stack Object:
+  ```js
+  let myStack = new Stack();
+  ```
 
-* Push elements into Stack:<br>
-  `myStack.push(value);`<br>
- **This function returns the _value being pushed_**
+* Push elements into Stack:
+  ```js
+  myStack.push(value); //This function returns the value being added/pushed
+  ```
 
-* Pop element from Stack:<br>
-  `myStack.pop();`<br>
- **This function returns the _popped value_**
+* Pop element from Stack:
+  ```js
+  myStack.pop(); //This function returns the _popped/removed value_
+  ```
 
-* Peek elements of Stack:<br>
-  `myStack.view();`<br>
- **This function returns the _stack array_**
+* Peek elements of Stack:
+  ```js
+  myStack.view(); //This function returns the _stack array_
+  ```
 
 ### Queues
 
-'myQueue' will be used as an example variable.
+_'myQueue'_ will be used as an example variable.
 
-* Create a new Queue Object:<br>
-  `let myQueue= new Queue();`
+* Create a new Queue Object:
+  ```js
+  let myQueue= new Queue();
+  ```
 
-* Push elements into Queue:<br>
-  `myQueue.push(value);`<br>
- **This function returns the _value being pushed_**
+* Push elements into Queue:
+  ```js
+  myQueue.push(value); //This function returns the _value being pushed_
+  ```
 
-* Pop element from the Queue:<br>
-  `myQueue.pop();`<br>
- **This function returns the _popped value_**
+* Pop element from the Queue:
+  ```js
+  myQueue.pop(); //This function returns the _popped value_
+  ```
 
-* Peek elements of Queue:<br>
-  `myQueue.view();`<br>
- **This function returns the _Queue array_**
+* Peek elements of Queue:
+  ```js
+  myQueue.view(); //This function returns the _Queue array_
+  ```
 
 ***
 
 ## Vector2D.js
 
 Library only provides static function.
-I will be using 'v' as an example variable name.
+I will be using _'v'_ as an example variable name.
 
-* Create a new (0,0) vector:<br>
-  `let v = new Vector();`
+* Create a new (0,0) vector:
+  ```js
+  let v = new Vector();
+  ```
 
-* Create a new vector at (x,y):<br>
-  `let v = new Vector(x, y);`
+* Create a new vector at (x,y):
+  ```js
+  let v = new Vector(x, y);
+  ```
 
 * Addition of Vectors:
-  1. add two vector:<br>
-    `Vector2D.add(vector_object, vector_object);`
-  2. addition of vector and a constant:<br>
-    `Vector2D.add(vector_object, constant);`
+  1. add two vector:
+    ```js
+    Vector2D.add(vector_object, vector_object);
+    ```
+  2. addition of vector and a constant:
+    ```js
+    Vector2D.add(vector_object, constant);
+    ```
 
 * Scaling of Vectors:
-  1. To a particular number:<br>
-    `Vector2D.setMag(constant, vector_object);`
-  2. With a vector:<br>
-    `Vector2D.mul(vector_object, vector_object);`
-  3. With a constant:<br>
-    `Vector2D.mul(vector_object, constant);`
+  1. To a particular number:
+    ```js
+    Vector2D.setMag(constant, vector_object);
+   ```
+  2. With a vector:
+    ```js
+    Vector2D.mul(vector_object, vector_object);
+    ```
+  3. With a constant:
+    ```js
+    Vector2D.mul(vector_object, constant);
+    ```
 
 * Subtraction of Vectors:
-  1. Subtract two vector:<br>
-    `Vector2D.sub(vector_object, vector_object);`
-  2. Subtraction of vector and a constant:<br>
-    `Vector2D.sub(vector_object, constant);`
+  1. Subtract two vector:
+    ```js
+    Vector2D.sub(vector_object, vector_object);
+    ```
+  2. Subtraction of vector and a constant:
+    ```js
+    Vector2D.sub(vector_object, constant);
+    ```
 
 * Division of Vectors:
-  1. Divide two vector:<br>
-    `Vector2D.div(vector_object, vector_object);`
-  2. Division of vector and a constant:<br>
-    `Vector2D.div(vector_object, constant);`
+  1. Divide two vector:
+    ```js
+    Vector2D.div(vector_object, vector_object);
+    ```
+  2. Division of vector and a constant:
+    ```js
+    Vector2D.div(vector_object, constant);
+    ```
 
 * Dot Product of Vectors:<br>
-    `Vector2D.dot(vector_object, vector_object);`
+    ```js
+    Vector2D.dot(vector_object, vector_object);
+    ```
 
 * Magnitude of Vector:<br>
-    `Vector2D.magnitude(vector_object);`
+    ```js
+    Vector2D.magnitude(vector_object);
+    ```
 
 * Normalization of Vectors:<br>
-    `Vector2D.normalize(vector_object);`
+    ```js
+    Vector2D.normalize(vector_object);
+    ```
 
 * Limit the size of a Vector:<br>
-    `Vector2D.limit(constant_limit, vector_object);`
+    ```js
+    Vector2D.limit(constant_limit, vector_object);
+    ```
 
 * Distance between two Vectors:<br>
-    `Vector2D.distance(vector_object, vector_object);`
+    ```js
+    Vector2D.distance(vector_object, vector_object);
+    ```
 
 * Angle between two Vectors:<br>
-    `Vector2D.angleBetween(vector_object, vector_object);`
+    ```js
+    Vector2D.angleBetween(vector_object, vector_object);
+    ```
 
 ***
 
