@@ -158,7 +158,7 @@ I will be using _'v'_ as an example variable name.
     ```js
     /*
     NOTE: All the fields are optional.
-    c :: RGB, RGBA, HEX, etc. _default:"black"_
+    c :: RGB, RGBA, HEX, etc. (default:"black")
     */
     s.fill({c:"red"});
     ```
@@ -167,25 +167,34 @@ I will be using _'v'_ as an example variable name.
     ```js
     /*
     NOTE: All the fields are optional.
-    c :: RGB, RGBA, HEX, etc. _default:"black"_
-    path :: the canvas path object _default:last-shape-created-path_
-    w :: width of line _default:1_
-    dash(array) :: sets the line dash pattern _default:[]_
-    dashOff :: sets the line dash offset, or "phase." _default:0_
+    c :: RGB, RGBA, HEX, etc. (default:"black")
+    path :: the canvas path object (default:last_shape_created_path)
+    w :: width of line (default:1)
+    dash(array) :: sets the line dash pattern (default:[])
+    dashOff :: sets the line dash offset, or "phase." (default:0)
     */
     s.stroke({color:"red", dash:[4,8], w: 4});
     s.stroke({w:30});
     ```
 
 * Lines:<br>
-  `s.line(start_x, start_y, end_x, end_y);`
+    ```js
+    /*
+    NOTE: All the fields are optional.
+    path :: the canvas path object (default:creates_new_path)
+    x :: the starting x position of the line (default:1)
+    y:: the starting y position of the line (default:1)
+    x1:: the ending x position of the line (default:10)
+    y1 :: the ending y position of the line (default:10)
+    cap :: the shape used to draw the end points of lines (default:"butt")
+    */
+    s.line({x:100, y: 200, x1:39, y1: 44});
+    s.stroke({w:30});
+    s.line({x:10, y: 20, x1:39, y1: 20, cap:"round"});
+    s.stroke({color:"red"});
+    ```
 
-  For example:<br>
-    `s.line(0, 0, 10, 10);`<br>
-    `s.fill('gray');`
-
-
-* Box:<br>
+* Rect/Square:<br>
   `s.box(start_x, start_y, width, height);`
 
   For example:<br>
