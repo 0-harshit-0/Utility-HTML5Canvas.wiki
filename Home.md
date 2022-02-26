@@ -1,14 +1,12 @@
 # Welcome to the Utility-HTML5Canvas wiki!
 
-description
-
 ***
 
 ## Data Structures
 
 ### stacks
 
-_'myStack'_ will be used as an example variable.
+_myStack_ will be used as an example variable.
 
 * Create a new Stack Object:
   ```js
@@ -32,7 +30,7 @@ _'myStack'_ will be used as an example variable.
 
 ### Queues
 
-_'myQueue'_ will be used as an example variable.
+_myQueue_ will be used as an example variable.
 
 * Create a new Queue Object:
   ```js
@@ -72,7 +70,7 @@ I will be using _'v'_ as an example variable name.
   ```
 
 * Addition of Vectors:
-  1. add two vector:
+  1. add two vectors:
     ```js
     Vector2D.add(vector_object, vector_object);
     ```
@@ -96,7 +94,7 @@ I will be using _'v'_ as an example variable name.
     ```
 
 * Subtraction of Vectors:
-  1. Subtract two vector:
+  1. Subtract two vectors:
     ```js
     Vector2D.sub(vector_object, vector_object);
     ```
@@ -106,7 +104,7 @@ I will be using _'v'_ as an example variable name.
     ```
 
 * Division of Vectors:
-  1. Divide two vector:
+  1. Divide two vectors:
     ```js
     Vector2D.div(vector_object, vector_object);
     ```
@@ -135,7 +133,7 @@ I will be using _'v'_ as an example variable name.
     Vector2D.limit(constant_limit, vector_object);
     ```
 
-* Distance between two Vectors:<br>
+* Distance between two Vectors:<be>
     ```js
     Vector2D.distance(vector_object, vector_object);
     ```
@@ -150,20 +148,31 @@ I will be using _'v'_ as an example variable name.
 ## Shapes.js
 
 * Create a new Shapes object and provide canvas context interface as an argument.<br>
-  `let s = new Shapes(canvas_context);`
+  For example:
+    ```js
+    const ctx = document.querySelector('canvas').getContext('2d');
+    let s = new Shapes(ctx);
+    ```
 
-  For example:<br>
-    `const ctx = document.querySelector('canvas').getContext('2d');`<br>
-    `let s = new Shapes(ctx);`
+* Fill<br>
+    ```js
+    /*
+    c :: RGB, RGBA, HEX, etc. 
+    */
+    s.fill({c:"red"});
+    ```
 
-* Fill and Stroke:<br>
- `s.fill(color[rgb, rgba, hex, string]);`
- `s.stroke(color[rgb, rgba, hex, string]);`
-
-  For example:<br>
-    `s.fill('gray');`
-    `s.stroke(#000000);`
-
+* Stroke<br>
+    ```js
+    /*
+    c :: RGB, RGBA, HEX, etc.
+    path :: the canvas path object
+    w :: width of line
+    dash(array) :: sets the line dash pattern
+    dashOff :: sets the line dash offset, or "phase."
+    */
+    s.stroke({color:"red"});
+    ```
 
 * Lines:<br>
   `s.line(start_x, start_y, end_x, end_y);`
