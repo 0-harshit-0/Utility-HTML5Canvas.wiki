@@ -157,7 +157,8 @@ I will be using _'v'_ as an example variable name.
 * Fill<br>
     ```js
     /*
-    c :: RGB, RGBA, HEX, etc. 
+    NOTE: All the fields are optional.
+    c :: RGB, RGBA, HEX, etc. _default:"black"_
     */
     s.fill({c:"red"});
     ```
@@ -165,13 +166,15 @@ I will be using _'v'_ as an example variable name.
 * Stroke<br>
     ```js
     /*
-    c :: RGB, RGBA, HEX, etc.
-    path :: the canvas path object
-    w :: width of line
-    dash(array) :: sets the line dash pattern
-    dashOff :: sets the line dash offset, or "phase."
+    NOTE: All the fields are optional.
+    c :: RGB, RGBA, HEX, etc. _default:"black"_
+    path :: the canvas path object _default:last-shape-created-path_
+    w :: width of line _default:1_
+    dash(array) :: sets the line dash pattern _default:[]_
+    dashOff :: sets the line dash offset, or "phase." _default:0_
     */
-    s.stroke({color:"red"});
+    s.stroke({color:"red", dash:[4,8], w: 4});
+    s.stroke({w:30});
     ```
 
 * Lines:<br>
