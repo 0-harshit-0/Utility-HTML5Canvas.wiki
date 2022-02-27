@@ -148,68 +148,83 @@ I will be using _'v'_ as an example variable name.
 ## Shapes.js
 
 * Create a new Shapes object and provide canvas context interface as an argument.<br>
-  For example:
-    ```js
-    const ctx = document.querySelector('canvas').getContext('2d');
-    let s = new Shapes(ctx);
-    ```
+  ```js
+  const ctx = document.querySelector('canvas').getContext('2d');
+  let s = new Shapes(ctx);
+  ```
 
 * Fill<br>
-    ```js
-    /*
-    NOTE: All the fields are optional.
-    c :: RGB, RGBA, HEX, etc. (default:"black")
-    */
-    s.fill({c:"red"});
-    ```
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  c:: RGB, RGBA, HEX, etc. (default:"black")
+  */
+  s.fill({c:"red"});
+  ```
 
 * Stroke<br>
-    ```js
-    /*
-    NOTE: All the fields are optional.
-    c :: RGB, RGBA, HEX, etc. (default:"black")
-    path :: the canvas path object (default:last_shape_created_path)
-    w :: width of line (default:1)
-    dash(array) :: sets the line dash pattern (default:[])
-    dashOff :: sets the line dash offset, or "phase." (default:0)
-    */
-    s.stroke({color:"red", dash:[4,8], w: 4});
-    s.stroke({w:30});
-    ```
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  c :: RGB, RGBA, HEX, etc. (default:"black")
+  path :: the canvas path object (default:last_shape_created_path)
+  w :: width of line (default:1)
+  dash(array) :: sets the line dash pattern (default:[])
+  dashOff :: sets the line dash offset, or "phase." (default:0)
+  */
+  s.stroke({color:"red", dash:[4,8], w: 4});
+  s.stroke({w:30});
+  ```
 
 * Lines:<br>
-    ```js
-    /*
-    NOTE: All the fields are optional.
-    path :: the canvas path object (default:creates_new_path)
-    x :: the starting x position of the line (default:1)
-    y:: the starting y position of the line (default:1)
-    x1:: the ending x position of the line (default:10)
-    y1 :: the ending y position of the line (default:10)
-    cap :: the shape used to draw the end points of lines (default:"butt")
-    */
-    s.line({x:100, y: 200, x1:39, y1: 44});
-    s.stroke({w:30});
-    s.line({x:10, y: 20, x1:39, y1: 20, cap:"round"});
-    s.stroke({color:"red"});
-    ```
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  path :: the canvas path object (default:creates_new_path)
+  x :: the starting x position of the line (default:1)
+  y :: the starting y position of the line (default:1)
+  x1 :: the ending x position of the line (default:10)
+  y1 :: the ending y position of the line (default:10)
+  cap :: the shape used to draw the end points of lines (default:"butt")
+  */
+  s.line({x:100, y: 200, x1:39, y1: 44});
+  s.stroke({w:30});
+  s.line({x:10, y: 20, x1:39, y1: 20, cap:"round"});
+  s.stroke({color:"red"});
+  ```
 
 * Rect/Square:<br>
-  `s.box(start_x, start_y, width, height);`
-
-  For example:<br>
-    `s.box(0, 0, 10, 10);`<br>
-    `s.stroke('black');//to make a stroked box`<br>
-    `s.fill('red'); //to make a filled box`
-
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  path :: the canvas path object (default:creates_new_path)
+  x :: the starting x position of the line (default:1)
+  y :: the starting y position of the line (default:1)
+  w :: the width of the rect (default:10)
+  h :: the height of the rect (default:10)
+  cap :: the shape used to join two line segments where they meet (default:"miter")
+  */
+  s.rect({x:170, y:100, w:100, h:20});
+  s.fill({c:"blue"});
+  s.stroke({c:"red", dash:[5,10], w:2});
+  ```
 
 * Circle:<br>
-  `s.circle(start_x, start_y, radii);`
-
-  For example:<br>
-    `s.circle(10, 10, 10);`<br>
-    `s.stroke('black');//to make a stroked ball`<br>
-    `s.fill('red'); //to make a filled ball`
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  path :: the canvas path object (default:creates_new_path)
+  x :: the starting x position of the line (default:20)
+  y :: the starting y position of the line (default:20)
+  r :: the radius of a circle (default:20)
+r :: the radius of a circle (default:20)
+r :: the radius of a circle (default:20)
+  h :: the height of the rect (default:10)
+  cap :: the shape used to join two line segments where they meet (default:"miter")
+  */
+  s.ellipse({x:300, y:300, r:50});
+  s.fill({c:"red"});
+  ```
 
 * Triangle:<br>
   1. Equilateral:
