@@ -20,12 +20,12 @@ _myStack_ will be used as an example variable.
 
 * Pop element from Stack:
   ```js
-  myStack.pop(); //This function returns the _popped/removed value_
+  myStack.pop(); //This function returns the popped/removed value
   ```
 
 * Peek elements of Stack:
   ```js
-  myStack.view(); //This function returns the _stack array_
+  myStack.view(); //This function returns the stack_array
   ```
 
 ### Queues
@@ -39,17 +39,17 @@ _myQueue_ will be used as an example variable.
 
 * Push elements into Queue:
   ```js
-  myQueue.push(value); //This function returns the _value being pushed_
+  myQueue.push(value); //This function returns the value being pushed
   ```
 
 * Pop element from the Queue:
   ```js
-  myQueue.pop(); //This function returns the _popped value_
+  myQueue.pop(); //This function returns the popped value
   ```
 
 * Peek elements of Queue:
   ```js
-  myQueue.view(); //This function returns the _Queue array_
+  myQueue.view(); //This function returns the queue_array
   ```
 
 ***
@@ -57,7 +57,7 @@ _myQueue_ will be used as an example variable.
 ## Vector2D.js
 
 Library only provides static function.
-I will be using _'v'_ as an example variable name.
+I will be using _v_ as an example variable name.
 
 * Create a new (0,0) vector:
   ```js
