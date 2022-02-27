@@ -181,10 +181,10 @@ I will be using _'v'_ as an example variable name.
   /*
   NOTE: All the fields are optional.
   path :: the canvas path object (default:creates_new_path)
-  x :: the starting x position of the line (default:1)
-  y :: the starting y position of the line (default:1)
-  x1 :: the ending x position of the line (default:10)
-  y1 :: the ending y position of the line (default:10)
+  x :: the starting X position of the line (default:1)
+  y :: the starting Y position of the line (default:1)
+  x1 :: the ending X position of the line (default:10)
+  y1 :: the ending Y position of the line (default:10)
   cap :: the shape used to draw the end points of lines (default:"butt")
   */
   s.line({x:100, y: 200, x1:39, y1: 44});
@@ -198,8 +198,8 @@ I will be using _'v'_ as an example variable name.
   /*
   NOTE: All the fields are optional.
   path :: the canvas path object (default:creates_new_path)
-  x :: the starting x position of the line (default:1)
-  y :: the starting y position of the line (default:1)
+  x :: the starting X position (default:1)
+  y :: the starting Y position (default:1)
   w :: the width of the rect (default:10)
   h :: the height of the rect (default:10)
   cap :: the shape used to join two line segments where they meet (default:"miter")
@@ -214,48 +214,50 @@ I will be using _'v'_ as an example variable name.
   /*
   NOTE: All the fields are optional.
   path :: the canvas path object (default:creates_new_path)
-  x :: the starting x position of the line (default:20)
-  y :: the starting y position of the line (default:20)
+  x :: the starting X position (default:20)
+  y :: the starting Y position (default:20)
   r :: the radius of a circle (default:20)
-r :: the radius of a circle (default:20)
-r :: the radius of a circle (default:20)
-  h :: the height of the rect (default:10)
-  cap :: the shape used to join two line segments where they meet (default:"miter")
+  rX :: the X radius of a circle (default:20)
+  rY :: the Y radius of a circle (default:20)
+  rotate :: the angle in radian, to rotate (default:0)
+  startAngle :: The angle at which the circle/ellipse starts (default:0)
+  endAngle :: The angle at which the circle/ellipse ends (default:Math.PI*2)
+  anticlock :: draws the ellipse counterclockwise (default:false)
   */
   s.ellipse({x:300, y:300, r:50});
   s.fill({c:"red"});
+  s.ellipse({x:320, y:300, rX:50, rY:90});
+  s.stroke({c:"green"});
   ```
 
 * Triangle:<br>
   1. Equilateral:
-    `s.eqTri(length, start_x, start_y, rotate_angle);`
-    
-    **rotate is not mandatory and it's default value is 0.**
-    For example:<br>
-      `s.eqTri(10, 10, 10, 10);`<br>
-      `s.stroke('black');//to make a stroked triangle`<br>
-      `s.fill('red'); //to make a filled triangle`
+    ```js
+    /*
+    NOTE: All the fields are optional.
+    path :: the canvas path object (default:creates_new_path)
+    x :: the starting X position (default:20)
+    y :: the starting Y position (default:20)
+    l :: the size/length of the triangle (default:20)
+    rotate :: the angle in radian, to rotate (default:0)
+    */
+    s.eqTri({x:180, y:270, l:50});
+    s.fill();
+    s.stroke({color: "red"});
+    ```
 
-
-* Ellipse:<br>
-  `s.ellipse(start_x, start_y, radius_x, radius_y, startangle, endangle, rotate, anticlock);`
-
-  **rotate and anti-clock are not mandatory and there default values are 0 and false respectively.**
-
-  For example:<br>
-    `s.ellipse(10, 10, 10, 10, Math.PI*4, 0);`<br>
-    `s.stroke('black');//to make a stroked ellipse`<br>
-    `s.fill('red'); //to make a filled ellipse`
-
-
-* Complex Shapes (more than 4 sides):<br>
-  `s.complex(length, start_x, start_y, sides, angle);`
-
-  **sides has a default value of 3 and angle is not mandatory and it's default values is 0.**
-
-  For example:<br>
-    `s.complex(10, 10, 10, 5); //creates a pentagon`<br>
-    `s.stroke('black');//to make a stroked ellipse`<br>
-    `s.fill('red'); //to make a filled ellipse`
-
-                                          +++++++++++++end++++++++++++++++
+* Polygons (n number of sides):<br>
+  ```js
+  /*
+  NOTE: All the fields are optional.
+  path :: the canvas path object (default:creates_new_path)
+  x :: the starting X position (default:20)
+  y :: the starting Y position (default:20)
+  l :: the size/length of the triangle (default:20)
+  sides :: number of sides (default:5)
+  rotate :: the angle in radian, to rotate (default:0)
+  */
+  s.polygon({x:170, y:270, l:50, sides:7});
+  s.fill();
+  s.stroke({color: "red"});
+  ```
