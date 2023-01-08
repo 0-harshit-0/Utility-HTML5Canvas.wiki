@@ -1,4 +1,4 @@
-# Welcome to the Utility-HTML5Canvas wiki!
+# Utility-HTML5Canvas wiki!
 
 ***
 
@@ -25,7 +25,7 @@ _myStack_ will be used as an example variable.
 
 * Peek elements of Stack:
   ```js
-  myStack.view(); //This function returns the stack_array
+  myStack.view(); //This function returns the stackArray
   ```
 
 ### Queues
@@ -49,7 +49,7 @@ _myQueue_ will be used as an example variable.
 
 * Peek elements of Queue:
   ```js
-  myQueue.view(); //This function returns the queue_array
+  myQueue.view(); //This function returns the queueArray
   ```
 
 ***
