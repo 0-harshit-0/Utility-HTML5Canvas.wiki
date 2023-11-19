@@ -150,7 +150,7 @@ I will be using _v_ as an example variable name.
 * Create a new Shapes object and provide canvas context interface as an argument.<br>
   ```js
   const ctx = document.querySelector('canvas').getContext('2d');
-  let s = new Shapes(ctx);
+  let s = new Shapes({canvas: canvasElement, context: canvasElement.getContext("2d")});
   ```
 
 * Fill<br>
